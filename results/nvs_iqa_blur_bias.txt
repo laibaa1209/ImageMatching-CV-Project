@@ -1,0 +1,4 @@
+naive PSNR: prefers the blurrier render in 66.3% of triplets
+aligned PSNR (ours): prefers the blurrier render in 55.7% of triplets
+oracle PSNR: prefers the blurrier render in 63.3% of triplets
+expert annotators: prefers the blurrier render in 41.3% of triplets

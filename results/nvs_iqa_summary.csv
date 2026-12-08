@@ -1,0 +1,7 @@
+metric,mode,desc,agreement
+PSNR,naive,"non-aligned ref, naive",38.333333333333336
+PSNR,aligned,"non-aligned ref, ALIKED+LG+MAGSAC aligned (ours)",48.333333333333336
+PSNR,oracle,aligned ref (oracle),59.333333333333336
+SSIM,naive,"non-aligned ref, naive",48.0
+SSIM,aligned,"non-aligned ref, ALIKED+LG+MAGSAC aligned (ours)",52.666666666666664
+SSIM,oracle,aligned ref (oracle),58.666666666666664
